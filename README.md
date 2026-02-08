@@ -42,7 +42,7 @@ Estos repositorios muestran mi capacidad para planificar, codificar y finalizar 
 
 Estoy abierto a recibir *feedback* sobre mis proyectos y a discutir oportunidades.
 
-| Contacto | Enlace |
+| Contacto |  |
 | :--- | :--- |
 | **LinkedIn** | https://www.linkedin.com/in/germancastillo-tuc1998/ |
 | **Correo Electrónico** | castillogerman0798@gmail.com |
