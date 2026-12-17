@@ -1,48 +1,49 @@
-## 🚀 ¡Hola! Soy Germán | FullStack Developer
+# ¡Hola! Soy Germán
 
-Soy un desarrollador con una base sólida en programación, enfocado en construir un portafolio robusto para mi primera oportunidad profesional.
+**Desarrollador Full-Stack Java** en Mindware (Valencia). Trabajo con Java, Spring Boot y Angular, y también con C# y .NET. Me interesan las APIs REST bien diseñadas, el código mantenible y las buenas prácticas como SOLID y Clean Architecture.
 
-Mi compromiso es el **aprendizaje continuo y la producción de código limpio**. Si la experiencia laboral es un punto débil, la iniciativa y la dedicación son mis fuertes.
+## Experiencia actual
 
----
+**Desarrollador Java en Mindware**, desde septiembre de 2026.
 
-### 🧠 Skills y Herramientas
+- Reviso especificaciones y diseño técnico antes de implementar.
+- Desarrollo componentes en Java y sus pruebas unitarias.
+- Participo en code reviews, dando y recibiendo feedback.
+- Trabajo en un equipo ágil con Git, JIRA y Jenkins.
 
-Mi stack principal lo he cultivado a través de proyectos personales y desafíos de código.
+## Proyecto destacado: Noemi
 
-| Categoría | Tecnologías Clave | Estado Actual / Foco |
-| :--- | :--- | :--- |
-| **Lenguajes Principales** | `Python`, `C#`, `C++` | Aplicando patrones de diseño y *testing* básico en los proyectos. |
-| **Bases de Datos** | `SQL` (MySQL/PostgreSQL) | Diseño de modelos de datos, optimización de consultas y normalización. |
-| **Próximo Objetivo** | ☁️ **Conceptos de Cloud (AWS/Azure)** | Aprender a desplegar y gestionar aplicaciones en un entorno *cloud*. |
-| **Control de Versiones** | `Git`, `GitHub` | Trabajo diario con *branching*, *pull requests* y colaboración. |
+Plataforma SaaS multiusuario para que los autónomos agilicen sus presupuestos y facturas.
 
----
+### Características técnicas
 
-### 🛠️ Proyectos Destacados (Mi Portafolio)
+- **Arquitectura:** cliente-servidor, multiusuario
+- **Backend:** API REST con Java y Spring Boot, autenticación JWT
+- **Frontend:** Angular y TypeScript
+- **Datos:** PostgreSQL
+- **Integraciones:** APIs REST externas
+- **CI/CD:** GitHub Actions
 
-Estos repositorios muestran mi capacidad para planificar, codificar y finalizar un proyecto funcional.
+Es un proyecto propio en el que me encargo de la arquitectura, el diseño y el despliegue.
 
-| Título del Repositorio | Descripción Breve | Tecnologías Principales | Live Demo / Estatus |
-| :--- | :--- | :--- | :--- |
-| **Proyecto de Gestion de prespuestos para autonomos** | Herramienta que automatiza la extracción de datos de una API pública y los formatea en CSV. | `Python`, `Requests`, `Pandas` | [Ver Código](https://github.com/CastilloGerman/Proyectos) |
-*(**Nota:** Cada proyecto tiene un `README.md` detallado explicando su propósito, instalación y uso.)*
+[Ver el código](https://github.com/CastilloGerman/Proyectos)
 
----
+## Stack
 
-### 💡 Mi Compromiso como Junior
-
-* **Actividad:** Mi historial de commits refleja un esfuerzo constante para mejorar mi código y aprender nuevas herramientas.
-* **Aprendizaje Activo:** Estoy invirtiendo varias horas a la semana en **implementacion de IA en mis proyectos**.
-* **Motivación:** Busco un entorno donde mis ganas de aprender y mi base técnica puedan crecer.
-
----
-
-### 📧 Contacto
-
-Estoy abierto a recibir *feedback* sobre mis proyectos y a discutir oportunidades.
-
-| Contacto |  |
+| Área | Tecnologías |
 | :--- | :--- |
-| **LinkedIn** | https://www.linkedin.com/in/germancastillo-tuc1998/ |
-| **Correo Electrónico** | castillogerman0798@gmail.com |
+| Backend | Java, Spring Boot, Spring Data JPA, Hibernate, C#, ASP.NET Core |
+| Frontend | Angular, TypeScript |
+| Bases de datos | PostgreSQL, MySQL, SQL Server |
+| DevOps y Cloud | Docker, GitHub Actions, Jenkins, AWS, Azure |
+| Herramientas | Git, JIRA, Claude Code, Cursor, APIs de OpenAI |
+
+## Formación
+
+Técnico en Desarrollo de Software, Instituto 9 de Julio (2018-2022).
+
+**Idiomas:** español, inglés (competencia profesional) y francés (básico).
+
+## Contacto
+
+[LinkedIn](https://www.linkedin.com/in/germancastillo-tuc1998/) · [Correo](mailto:castillogerman0798@gmail.com)
